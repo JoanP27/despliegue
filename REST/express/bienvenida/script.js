@@ -10,4 +10,4 @@ app.get('/fecha', (req, res) => {
     res.send(date);
 });
 
-app.listen(8080);
+app.listen(80);
